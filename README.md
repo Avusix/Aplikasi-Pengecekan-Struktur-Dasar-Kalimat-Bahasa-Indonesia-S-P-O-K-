@@ -1,0 +1,1 @@
+# Aplikasi-Pengecekan-Struktur-Dasar-Kalimat-Bahasa-Indonesia-S-P-O-K-
